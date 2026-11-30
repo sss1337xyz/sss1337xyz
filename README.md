@@ -43,8 +43,8 @@ I build things, explore new technologies, and turn ideas into working software w
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sss1337xyz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Artem's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sss1337xyz&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<img height="165" src="./profile/stats.svg" alt="Artem's GitHub stats" />
+<img height="165" src="./profile/top-langs.svg" alt="Most used languages" />
 
 </div>
 
