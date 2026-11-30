@@ -32,6 +32,7 @@ jobs:
           options: username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true
           path: profile/stats.svg
           token: ${{ secrets.README_STATS_PAT || github.token }}
+          core_version: 2.3.1
           fail_on_error: true
 
       - name: Generate top languages card
@@ -41,6 +42,7 @@ jobs:
           options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&theme=tokyonight&hide_border=true
           path: profile/top-langs.svg
           token: ${{ secrets.README_STATS_PAT || github.token }}
+          core_version: 2.3.1
           fail_on_error: true
 
       - name: Commit updated cards
