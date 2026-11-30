@@ -6,7 +6,7 @@
 
 I build things, explore new technologies, and turn ideas into working software with code and AI.
 
-[![Profile views](https://komarev.com/ghpvc/?username=sss1337xyz&style=for-the-badge&color=7F00FF)](https://github.com/sss1337xyz)
+[![Profile views](https://komarev.com/ghpvc/?username=sss1337xyz&label=PROFILE+VIEWS&color=7F00FF&style=for-the-badge)](https://github.com/sss1337xyz)
 [![GitHub followers](https://img.shields.io/github/followers/sss1337xyz?style=for-the-badge&logo=github&label=Followers&color=181717)](https://github.com/sss1337xyz?tab=followers)
 
 </div>
