@@ -43,8 +43,8 @@ I build things, explore new technologies, and turn ideas into working software w
 
 <div align="center">
 
-<img height="165" src="./profile/stats.svg?v=48862187070" alt="Artem's GitHub stats" />
-<img height="165" src="./profile/top-langs.svg?v=48862187070" alt="Most used languages" />
+<img height="165" src="./profile/stats.svg?v=49010399444" alt="Artem's GitHub stats" />
+<img height="165" src="./profile/top-langs.svg?v=49010399444" alt="Most used languages" />
 
 </div>
 
